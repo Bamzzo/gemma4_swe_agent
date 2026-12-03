@@ -1,0 +1,25 @@
+submission_id,submitted_utc,version,key_variable,public_score,private_score,status
+56906965,2026-10-07 09:30:34,v5,prompt 5475 chars; 8 min; temp 0.2; calls 28,0.12,0.15,scored
+56954281,2026-10-08 12:42:53,v6,long prompt; max_time_minutes 4.5,0.08,0.12,scored
+57061091,2026-10-11 03:40:17,v7,prompt 2556 chars; 8 min; temp 0.2; calls 28,0.18,0.15,scored
+57143889,2026-10-13 12:39:33,v8,same prompt as v7; graph tools removed from agent.yaml,0.15,0.15,scored
+57252956,2026-10-16 03:18:32,v9,v7 prompt plus thinking_level low,0.18,0.10,scored
+57294695,2026-10-17 04:14:44,v7,resubmit of the same v7 bytes,0.15,0.13,scored
+57334688,2026-10-18 02:18:01,v10,prompt 2770 chars; neighbor-search wording,0.15,0.13,scored
+57377717,2026-10-19 02:03:24,v11,prompt 2553 chars; edit-by-call-8 wording,0.15,0.15,scored
+57417718,2026-10-20 02:04:11,v12,v7 with timeout_seconds 300,0.17,0.13,scored
+57474939,2026-10-21 09:08:41,v13,prompt 2885 chars; multi-file wording,0.15,0.13,scored
+57975443,2026-11-04 07:07:19,v14,read-only code_analyzer sub-agent,0.13,0.15,scored
+58043183,2026-11-06 02:59:55,v15,v7 with max_tool_calls 40,0.17,0.18,scored
+58113258,2026-11-08 03:26:57,v16,prompt 2760 chars; max_time_minutes 7,0.17,0.12,scored
+58232041,2026-11-11 08:58:01,v17,prompt 6985 chars; max_time_minutes 7; temp 0.2,0.17,0.13,scored
+58331722,2026-11-14 04:42:52,v7,third submit of the same v7 bytes,0.13,0.12,scored
+58450850,2026-11-17 01:11:41,v9,resubmit of the same v9 bytes,0.12,0.13,scored
+58565366,2026-11-19 14:47:55,v17,resubmit of the same v17 bytes,0.15,0.13,scored
+58647488,2026-11-21 03:01:20,v18,prompt 7133 chars; temp 0.4; 8 min,,,timeout
+58724448,2026-11-22 14:01:05,v19,same prompt as v18; temp 0.6; 8 min,0.17,0.13,scored
+58802523,2026-11-24 00:33:09,v20,adapter main_lora; temp 0.2; 7 min,,,timeout
+58874821,2026-11-25 07:37:12,v21,adapter main_lora; temp 0.2; 6 min,0.05,0.03,scored
+58947731,2026-11-26 12:57:54,v22,v19 prompt; no adapter; temp 0.6; 6 min,0.17,0.12,scored
+59032829,2026-11-28 03:38:34,v23,prompt 8112 chars; repo map; temp 0.6; 7 min,0.17,0.12,scored
+59100782,2026-11-29 11:38:42,v24,prompt 2963 chars; temp 0.45; 6.5 min; contract check,0.12,0.10,scored

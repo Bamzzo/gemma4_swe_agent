@@ -1,0 +1,110 @@
+{
+  "tasks": 129,
+  "note": "Aggregate counts of gold-patch paths only. No issue text and no patch body.",
+  "repos": {
+    "fastapi/fastapi": 67,
+    "psf/requests": 13,
+    "Textualize/rich": 48,
+    "encode/httpx": 1
+  },
+  "patches_with_multiple_files": 38,
+  "files_per_patch": {
+    "1": 91,
+    "2": 19,
+    "3": 5,
+    "4": 3,
+    "5": 1,
+    "7": 2,
+    "8": 1,
+    "9": 2,
+    "10": 2,
+    "11": 1,
+    "20": 1,
+    "26": 1
+  },
+  "patches_touching_docs_src": 15,
+  "patches_touching_tests": 0,
+  "rich_patches_touching_unicode_data": 1,
+  "requests_patches_outside_src_requests": 0,
+  "httpx_path_tops": {
+    "ahttpx": 3,
+    "httpx": 4
+  },
+  "most_touched_files": [
+    {
+      "repo": "fastapi/fastapi",
+      "path": "fastapi/dependencies/utils.py",
+      "tasks": 27
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "path": "fastapi/routing.py",
+      "tasks": 16
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "path": "fastapi/_compat/v2.py",
+      "tasks": 13
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "path": "fastapi/openapi/utils.py",
+      "tasks": 12
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "path": "fastapi/applications.py",
+      "tasks": 7
+    },
+    {
+      "repo": "Textualize/rich",
+      "path": "rich/console.py",
+      "tasks": 7
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "path": "fastapi/dependencies/models.py",
+      "tasks": 7
+    },
+    {
+      "repo": "Textualize/rich",
+      "path": "rich/cells.py",
+      "tasks": 6
+    },
+    {
+      "repo": "psf/requests",
+      "path": "src/requests/utils.py",
+      "tasks": 5
+    },
+    {
+      "repo": "Textualize/rich",
+      "path": "rich/segment.py",
+      "tasks": 5
+    },
+    {
+      "repo": "Textualize/rich",
+      "path": "rich/markdown.py",
+      "tasks": 5
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "path": "fastapi/params.py",
+      "tasks": 5
+    },
+    {
+      "repo": "Textualize/rich",
+      "path": "rich/syntax.py",
+      "tasks": 4
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "path": "fastapi/exceptions.py",
+      "tasks": 4
+    },
+    {
+      "repo": "psf/requests",
+      "path": "src/requests/models.py",
+      "tasks": 3
+    }
+  ]
+}

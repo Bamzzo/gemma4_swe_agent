@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.zip
+*.jsonl
+*.parquet
+*.log
+out/
+outputs/
+.DS_Store
